@@ -1,9 +1,9 @@
 {
- "version": "1.10.3",
- "url_exe": "https://github.com/MaxCoding2026/agente-respaldo-releases/releases/download/v1.10.3/AgenteRespaldo-1.10.3-actualizable.exe",
- "sha256": "8c59c26147b6507e05a420e22839e6881acd1b5283f512252991bc01ad216b01",
- "tamano": 17566303,
- "fecha": "2026-12-07T23:31:22.720126",
- "notas": "La ventana responde mucho mas rapido; corre un solo respaldo a la vez; ya no queda la ventana negra de consola abierta.",
- "firma": "823e38a6b87592c8506ee44d54bf00ffba896a80c04e2792585053b8fb112f64dbe173bb0195f8e1703d3df2524a492acbd36e59d562c59f8607ff6e76a1b60c"
+ "version": "1.11.0",
+ "url_exe": "https://github.com/MaxCoding2026/agente-respaldo-releases/releases/download/v1.11.0/AgenteRespaldo-1.11.0-actualizable.exe",
+ "sha256": "d4b64bc6aa6d8bb5cdc7c6843e2136e8bf8a75b0dd5f0393a61c8a96a33801bf",
+ "tamano": 17586594,
+ "fecha": "2026-12-08T16:30:09.302722",
+ "notas": "Buscar ahora encuentra archivos tambien en otros discos o carpetas que se agreguen con 'Donde buscar'. Textos que se cortaban en esa pantalla, corregidos.",
+ "firma": "b8e96f79500bba51af4118be285ac63f11962ad740f72dd750ec64c49d57586c4d855d27d4cda8a2d562e72b8e4449429e95f7b7e9e54141bfd77a79588a0a00"
 }
