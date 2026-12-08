@@ -1,9 +1,9 @@
 {
- "version": "1.11.0",
- "url_exe": "https://github.com/MaxCoding2026/agente-respaldo-releases/releases/download/v1.11.0/AgenteRespaldo-1.11.0-actualizable.exe",
- "sha256": "d4b64bc6aa6d8bb5cdc7c6843e2136e8bf8a75b0dd5f0393a61c8a96a33801bf",
- "tamano": 17586594,
- "fecha": "2026-12-08T16:30:09.302722",
- "notas": "Buscar ahora encuentra archivos tambien en otros discos o carpetas que se agreguen con 'Donde buscar'. Textos que se cortaban en esa pantalla, corregidos.",
- "firma": "b8e96f79500bba51af4118be285ac63f11962ad740f72dd750ec64c49d57586c4d855d27d4cda8a2d562e72b8e4449429e95f7b7e9e54141bfd77a79588a0a00"
+ "version": "1.11.1",
+ "url_exe": "https://github.com/MaxCoding2026/agente-respaldo-releases/releases/download/v1.11.1/AgenteRespaldo-1.11.1-actualizable.exe",
+ "sha256": "1ae5333c3589e154d25ce520f95c885a95972a7ee8d1d5668f3f332a66855772",
+ "tamano": 17590667,
+ "fecha": "2026-12-08T17:37:50.734976",
+ "notas": "Buscar: al elegir un disco aparecen tambien las copias guardadas en el; guion, guion bajo y espacio valen igual; primero salen las coincidencias por nombre.",
+ "firma": "2af2869aa353ef854f119da9cf184f4c21f09f2fe7e5ebba33223dc42d3676bbbb0385cceddbf1cf2cdd5f77e46fe1e4b3c0495032ff8479ecc416e17810db03"
 }
