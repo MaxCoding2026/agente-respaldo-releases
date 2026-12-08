@@ -1,9 +1,9 @@
 {
- "version": "1.10.2",
- "url_exe": "https://github.com/MaxCoding2026/agente-respaldo-releases/releases/download/v1.10.2/AgenteRespaldo-1.10.2-actualizable.exe",
- "sha256": "8983c0031770809235e938aa951531428d13775b36f632e2888e5f313f7b3a52",
- "tamano": 17550340,
- "fecha": "2026-11-01T17:05:39.266349",
- "notas": "Respaldo V 1.10.2: seguridad. La carpeta de instalacion queda protegida (si tu instalacion es anterior, el programa te avisa como corregirla), las actualizaciones se vuelven a verificar antes de aplicarse, la tarea del informe ya no usa permisos de administrador y las claves de ZIP exigen 12 caracteres.",
- "firma": "aadb4fbe565aabe184a3615ae6febd8974670fff74939437c9324fadf9e7f14fe33b2ef7392b3e3aeea19fae8576638af2b4118c75e22ad854f1e0fde32a4902"
+ "version": "1.10.3",
+ "url_exe": "https://github.com/MaxCoding2026/agente-respaldo-releases/releases/download/v1.10.3/AgenteRespaldo-1.10.3-actualizable.exe",
+ "sha256": "8c59c26147b6507e05a420e22839e6881acd1b5283f512252991bc01ad216b01",
+ "tamano": 17566303,
+ "fecha": "2026-12-07T23:31:22.720126",
+ "notas": "La ventana responde mucho mas rapido; corre un solo respaldo a la vez; ya no queda la ventana negra de consola abierta.",
+ "firma": "823e38a6b87592c8506ee44d54bf00ffba896a80c04e2792585053b8fb112f64dbe173bb0195f8e1703d3df2524a492acbd36e59d562c59f8607ff6e76a1b60c"
 }
