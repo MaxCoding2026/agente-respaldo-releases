@@ -1,9 +1,9 @@
 {
- "version": "1.11.1",
- "url_exe": "https://github.com/MaxCoding2026/agente-respaldo-releases/releases/download/v1.11.1/AgenteRespaldo-1.11.1-actualizable.exe",
- "sha256": "1ae5333c3589e154d25ce520f95c885a95972a7ee8d1d5668f3f332a66855772",
- "tamano": 17590667,
- "fecha": "2026-12-08T17:37:50.734976",
- "notas": "Buscar: al elegir un disco aparecen tambien las copias guardadas en el; guion, guion bajo y espacio valen igual; primero salen las coincidencias por nombre.",
- "firma": "2af2869aa353ef854f119da9cf184f4c21f09f2fe7e5ebba33223dc42d3676bbbb0385cceddbf1cf2cdd5f77e46fe1e4b3c0495032ff8479ecc416e17810db03"
+ "version": "1.11.2",
+ "url_exe": "https://github.com/MaxCoding2026/agente-respaldo-releases/releases/download/v1.11.2/AgenteRespaldo-1.11.2-actualizable.exe",
+ "sha256": "354149a9c670ad75b4d9ce8a0ebe3d79165f512837ef31396d131c8c9477b9d4",
+ "tamano": 17593429,
+ "fecha": "2026-12-08T17:59:21.126079",
+ "notas": "Mejora para las copias a Google Drive: un archivo modificado ahora se escribe sobre el mismo archivo y, si no verifica, se vuelve a copiar una vez.",
+ "firma": "3006560050c97eaaf82fd5e36023c759fbf3d11ffc73233918381da4de60b78e1850f2221b75a60b17e00f31df186d0fd13b3324c889ff5d4e41b22008fc7e09"
 }
