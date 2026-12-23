@@ -1,9 +1,9 @@
 {
- "version": "1.11.3",
- "url_exe": "https://github.com/MaxCoding2026/agente-respaldo-releases/releases/download/v1.11.3/AgenteRespaldo-1.11.3-actualizable.exe",
- "sha256": "0b86fbae0f14770d6567333fc1c3366a8fd84a8066462213727a54842b0a744c",
- "tamano": 17593314,
- "fecha": "2026-12-23T14:49:25.109276",
- "notas": "Limpieza de textos y ejemplos. El programa funciona igual que la 1.11.2.",
- "firma": "8aa6f3c9d9cbdf78ef30570bbeba6c2d3e59e0808e9715b135247132c7eb60c4f10125efdd64fcc202eb7763de51409badc45eb7e54a54d6eaa3ef95d0769c04"
+ "version": "1.11.4",
+ "url_exe": "https://github.com/MaxCoding2026/agente-respaldo-releases/releases/download/v1.11.4/AgenteRespaldo-1.11.4-actualizable.exe",
+ "sha256": "c122e7ec736b242238cbe82c81ebbb411972fe0cdadf7f6d492b34d9f4917d08",
+ "tamano": 17592829,
+ "fecha": "2026-12-23T15:21:37.818295",
+ "notas": "Limpieza de textos internos. El programa funciona igual que la 1.11.3.",
+ "firma": "197521668587e8edb95cf86ecb4d544b6a79885b07925749158ee3814bab81c4b2c76d1c29d080d98b903427bcdb3391242e13a3502f8ae190eb9b4da1529404"
 }
